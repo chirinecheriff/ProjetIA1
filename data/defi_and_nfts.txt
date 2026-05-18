@@ -1,0 +1,24 @@
+DeFi and NFTs
+
+Decentralized Finance (DeFi) refers to financial services built on blockchain networks without traditional intermediaries.
+
+Examples:
+- Decentralized exchanges (DEXs)
+- Lending protocols
+- Yield farming
+- Stablecoins
+
+Smart contracts automate financial operations transparently.
+
+NFTs (Non-Fungible Tokens) are unique digital assets representing ownership of digital or physical items.
+NFTs are commonly used for:
+- Digital art
+- Gaming assets
+- Music ownership
+- Collectibles
+
+Challenges:
+- Scalability
+- High gas fees
+- Regulatory concerns
+- Security exploits

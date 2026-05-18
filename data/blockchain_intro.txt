@@ -1,0 +1,23 @@
+Blockchain Introduction
+
+Blockchain is a distributed ledger technology where transactions are recorded in blocks linked cryptographically.
+Each block contains transaction data, a timestamp, and a hash of the previous block.
+
+Main characteristics:
+- Decentralization
+- Transparency
+- Immutability
+- Security through cryptography
+
+Consensus mechanisms:
+- Proof of Work (PoW)
+- Proof of Stake (PoS)
+
+Blockchain applications:
+- Cryptocurrencies
+- Supply chain tracking
+- Smart contracts
+- Digital identity
+- Decentralized finance (DeFi)
+
+Ethereum introduced programmable smart contracts, enabling decentralized applications (dApps).

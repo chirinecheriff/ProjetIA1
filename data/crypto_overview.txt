@@ -1,0 +1,27 @@
+Cryptocurrency Overview
+
+Cryptocurrencies are digital assets secured by cryptography and often powered by blockchain networks.
+
+Important cryptocurrencies:
+- Bitcoin (BTC): first decentralized cryptocurrency.
+- Ethereum (ETH): supports smart contracts and dApps.
+- Solana (SOL): high-speed blockchain platform.
+- Binance Coin (BNB): utility token for Binance ecosystem.
+
+Key concepts:
+- Wallets: software or hardware for storing crypto keys.
+- Public key: address used to receive funds.
+- Private key: secret key used to sign transactions.
+- Mining: validating transactions in PoW systems.
+- Staking: locking tokens to support PoS networks.
+
+Risks:
+- High volatility
+- Regulatory uncertainty
+- Smart contract vulnerabilities
+- Market manipulation
+
+Benefits:
+- Borderless transactions
+- Financial inclusion
+- Decentralized ownership

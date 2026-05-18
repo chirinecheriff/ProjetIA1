@@ -1,0 +1,15 @@
+Finance Basics
+
+Finance is the study of money management, investments, assets, liabilities, and financial systems. 
+Personal finance includes budgeting, saving, debt management, and retirement planning. 
+Corporate finance focuses on capital structure, company valuation, and investment decisions.
+
+Key concepts:
+- Inflation: increase in prices over time reducing purchasing power.
+- Interest rates: cost of borrowing money.
+- Compound interest: earning interest on both principal and previous interest.
+- Diversification: reducing risk by spreading investments across assets.
+- Liquidity: how quickly an asset can be converted to cash.
+
+Financial markets include stock markets, bond markets, commodities, and derivatives.
+Risk management is central to financial decision-making.
